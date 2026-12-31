@@ -15,6 +15,7 @@ dependencies = [
     "langchain-google-vertexai>=3.3.0",
     "pydantic>=2.14.4",
     "pymupdf>=2.3",
+    "pytest>=9.2.0",
 ]
 
 [project.scripts]
