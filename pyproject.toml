@@ -1,0 +1,29 @@
+
+[project]
+name = "document-extraction"
+version = "0.1.0"
+description = "Intelligent Document Extraction System"
+readme = "README.md"
+authors = [
+    { name = "Pruthvi Rathod", email = "pruthvirathod4545@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.7.1",
+    "langchain-google-genai>=4.4.4",
+    "langchain-google-vertexai>=3.3.0",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.3",
+]
+
+[project.scripts]
+document-extraction = "app.main:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "."
+module-name = "app"

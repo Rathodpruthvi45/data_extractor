@@ -1,0 +1,14 @@
+{
+  "invoice_number": null,
+  "invoice_date": "2023-06-05",
+  "vendor_name": null,
+  "vendor_tax_id": null,
+  "currency": "USD",
+  "subtotal": "0.00",
+  "discount": "0",
+  "shipping": "0",
+  "rounding": "0",
+  "taxes": [],
+  "total": "0.00",
+  "line_items": []
+}

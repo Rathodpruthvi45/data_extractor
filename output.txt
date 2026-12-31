@@ -1,0 +1,79 @@
+Key '$defs' is not supported in schema, ignoring
+{
+  "invoice_number": {
+    "raw": "36258",
+    "evidence": "# 36258",
+    "page": "1"
+  },
+  "invoice_date": {
+    "raw": "Mar 06 2012",
+    "evidence": "Date:              Mar 06 2012",
+    "page": "1"
+  },
+  "vendor_name": {
+    "raw": "SuperStore",
+    "evidence": "SuperStore",
+    "page": "1"
+  },
+  "vendor_tax_id": {
+    "raw": "CA-2012-AB10015140-40974",
+    "evidence": "Order ID : CA-2012-AB10015140-40974",
+    "page": "1"
+  },
+  "currency": {
+    "raw": "$",
+    "evidence": "Balance Due:                       $50.10",
+    "page": "1"
+  },
+  "subtotal": {
+    "raw": "$48.71",
+    "evidence": "Subtotal:                   $48.71",
+    "page": "1"
+  },
+  "discount": {
+    "raw": "$9.74",
+    "evidence": "Discount (20%):                      $9.74",
+    "page": "1"
+  },
+  "shipping": {
+    "raw": "$11.13",
+    "evidence": "Shipping:                    $11.13",
+    "page": "1"
+  },
+  "rounding": {
+    "raw": "$0.00",
+    "evidence": "Total:                   $50.10",
+    "page": "1"
+  },
+  "taxes": [],
+  "total": {
+    "raw": "$50.10",
+    "evidence": "Total:                   $50.10",
+    "page": "1"
+  },
+  "line_items": [
+    {
+      "description": {
+        "raw": "Global Push Button Manager's Chair, Indigo\nChairs, Furniture, FUR-CH-4421",
+        "evidence": "Global Push Button Manager's Chair, Indigo\nChairs, Furniture, FUR-CH-4421",
+        "page": "1"
+      },
+      "quantity": {
+        "raw": "1",
+        "evidence": "1",
+        "page": "1"
+      },
+      "unit_price": {
+        "raw": "$48.71",
+        "evidence": "$48.71",
+        "page": "1"
+      },
+      "amount": {
+        "raw": "$48.71",
+        "evidence": "$48.71",
+        "page": "1"
+      }
+    }
+  ]
+}
+

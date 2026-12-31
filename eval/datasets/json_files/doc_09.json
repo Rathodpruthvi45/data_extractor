@@ -1,0 +1,21 @@
+{
+  "invoice_number": "6817",
+  "invoice_date": "2012-10-23",
+  "vendor_name": "SuperStore",
+  "vendor_tax_id": null,
+  "currency": "USD",
+  "subtotal": "10604.00",
+  "discount": "0",
+  "shipping": "68.30",
+  "rounding": "0",
+  "taxes": [],
+  "total": "10672.30",
+  "line_items": [
+    {
+      "description": "Samsung Smart Phone, VoIP",
+      "quantity": "5",
+      "unit_price": "2120.80",
+      "amount": "10604.00"
+    }
+  ]
+}
