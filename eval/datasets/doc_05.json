@@ -1,0 +1,21 @@
+{
+  "invoice_number": "36651",
+  "invoice_date": "2012-05-12",
+  "vendor_name": "SuperStore",
+  "vendor_tax_id": null,
+  "currency": "USD",
+  "subtotal": "1676.74",
+  "discount": "335.35",
+  "shipping": "11.69",
+  "rounding": "0",
+  "taxes": [],
+  "total": "1353.08",
+  "line_items": [
+    {
+      "description": "Iceberg Nesting Folding Chair, 19w x 6d x 43h",
+      "quantity": "6",
+      "unit_price": "279.46",
+      "amount": "1676.74"
+    }
+  ]
+}

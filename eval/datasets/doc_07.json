@@ -1,0 +1,21 @@
+{
+  "invoice_number": "37425",
+  "invoice_date": "2012-10-24",
+  "vendor_name": "SuperStore",
+  "vendor_tax_id": null,
+  "currency": "USD",
+  "subtotal": "197.63",
+  "discount": "39.53",
+  "shipping": "2.84",
+  "rounding": "0",
+  "taxes": [],
+  "total": "160.94",
+  "line_items": [
+    {
+      "description": "GBC VeloBind Cover Sets",
+      "quantity": "4",
+      "unit_price": "49.41",
+      "amount": "197.63"
+    }
+  ]
+}

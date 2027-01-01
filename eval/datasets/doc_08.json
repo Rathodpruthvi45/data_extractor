@@ -1,0 +1,21 @@
+{
+  "invoice_number": "38460",
+  "invoice_date": "2012-04-21",
+  "vendor_name": "SuperStore",
+  "vendor_tax_id": null,
+  "currency": "USD",
+  "subtotal": "1982.72",
+  "discount": "0",
+  "shipping": "55.20",
+  "rounding": "0",
+  "taxes": [],
+  "total": "2037.92",
+  "line_items": [
+    {
+      "description": "Staples",
+      "quantity": "8",
+      "unit_price": "247.84",
+      "amount": "1982.72"
+    }
+  ]
+}
